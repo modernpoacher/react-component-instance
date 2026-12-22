@@ -1,6 +1,6 @@
 {
   "name": "react-component-instance",
-  "version": "0.0.201",
+  "version": "0.0.202",
   "description": "Get a React class component instance from its DOM Element",
   "keywords": [
     "react",
